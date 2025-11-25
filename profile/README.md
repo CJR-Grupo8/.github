@@ -51,13 +51,16 @@
 ```bash
 git clone https://github.com/CJR-Grupo8/web-backend.git
 cd web-backend
+```
 
+Depois, crie outra pasta para o front
+```bash
 git clone https://github.com/CJR-Grupo8/web-frontend.git
 cd web-frontend
 ```
 
 ### 2. Instalar dependências 
-Instale o Node (v.20+)
+Instale o Node (v.20+) (faça em ambas as pastas)
 ```bash
 npm install
 ```
